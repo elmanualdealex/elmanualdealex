@@ -115,9 +115,11 @@ A selection of projects where I apply my knowledge and explore new technologies.
 
 <div align="center">
 
-💼 LinkedIn  : 
-🐙 GitHub  : https://github.com/elmanualdealex/
-🌎 Portfolio Website  : https://elmanualdealex.com/
+[💼 LinkedIn]()
+
+[🐙 GitHub](https://github.com/elmanualdealex/)
+
+[🌎 Portfolio Website](https://elmanualdealex.com/)
 
 </div>
 
