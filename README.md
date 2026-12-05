@@ -1,132 +1,122 @@
-# 👋 Hi, I'm Alex
+# Hi, I'm Alex
 
 <div align="center">
 
-### 💻 Computer Systems Engineering Student  
-### Building software, exploring technology, and turning ideas into reality.
+### Computer Systems Engineering Student
+**Software Development · Systems Engineering · Technology**
 
-[![GitHub followers](https://img.shields.io/github/followers/elmanualdealex?style=flat&logo=github)](https://github.com/elmanualdealex)
-[![Profile Views](https://komarev.com/ghpvc/?username=elmanualdealex&color=blue)](https://github.com/elmanualdealex)
+I enjoy building software, solving technical problems, and exploring how technology can turn ideas into practical solutions.
+
+[![GitHub Followers](https://img.shields.io/github/followers/elmanualdealex?style=flat&logo=github&label=Followers)](https://github.com/elmanualdealex)
+[![Profile Views](https://komarev.com/ghpvc/?username=elmanualdealex&color=blue&style=flat&label=Profile%20Views)](https://github.com/elmanualdealex)
 
 </div>
 
 ---
 
-## 🧑🏻‍💻 About Me
+## About Me
 
-I'm a Computer Systems Engineering student passionate about software development, artificial intelligence, cybersecurity, and emerging technologies.
+I'm a Computer Systems Engineering student interested in software engineering, application development, and the technologies behind modern computing systems.
 
-I enjoy building applications, experimenting with new tools, and continuously improving my skills through personal projects and self-learning.
+I enjoy learning by building projects, experimenting with different technologies, and understanding how software works beyond the code itself.
 
-Currently exploring:
+My main areas of interest include:
 
-- 🤖 Artificial Intelligence & Machine Learning
-- 🌐 Full-Stack Development
-- 🛡️ Cybersecurity
-- ☁️ Cloud Infrastructure
-- ⚙️ Software Architecture
+- Software Engineering & System Design
+- Full-Stack & Mobile Development
+- Artificial Intelligence & Machine Learning
+- Cybersecurity
+- Cloud Computing & Infrastructure
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-A selection of projects where I apply my knowledge and explore new technologies.
+Projects where I apply what I learn and develop my engineering skills.
 
 | Project | Description | Technologies |
-| --- | --- | --- |
-| 📚 [Library System](https://github.com/elmanualdealex/library-terminal-system) | A terminal-based CRUD library management system. | Java, OOP |
+|:---|:---|:---|
+| [**Library Terminal System**](https://github.com/elmanualdealex/library-terminal-system) | A command-line library management system featuring CRUD operations and object-oriented programming principles. | Java, OOP |
 
 ---
 
-<h2 align="center">🌱 Tech Stack</h2>
+## Tech Stack
 
-<h4 align="center">💻 Programming Languages</h4>
+### Programming Languages
 
-<p align="center">
-  
-<img src="https://img.shields.io/badge/Bash-101010.svg?logo=gnu-bash&logoColor=white">
-<img src="https://img.shields.io/badge/C-00599C.svg?logo=c&logoColor=white">
-<img src="https://img.shields.io/badge/C%2B%2B-00599C.svg?logo=cplusplus&logoColor=white">
-<img src="https://img.shields.io/badge/C%23-239120.svg?logo=csharp&logoColor=white">
-<img src="https://img.shields.io/badge/Java-ED8B00.svg?logo=openjdk&logoColor=white">
-<img src="https://img.shields.io/badge/Python-3776AB.svg?logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?logo=javascript&logoColor=black">
-<img src="https://img.shields.io/badge/TypeScript-3178C6.svg?logo=typescript&logoColor=white">
-<img src="https://img.shields.io/badge/Rust-000000.svg?logo=rust&logoColor=white">
-<img src="https://img.shields.io/badge/SQL-4479A1.svg?logo=postgresql&logoColor=white">
-<img src="https://img.shields.io/badge/Go-444144.svg?logo=go&logoColor=white">
-
+<p>
+  <img alt="C" src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white">
+  <img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white">
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white">
+  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white">
+  <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white">
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-121011?style=flat&logo=gnubash&logoColor=white">
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white">
 </p>
 
+### Frameworks & Libraries
 
-<h4 align="center">🌐 Frameworks & Libraries</h4>
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/.NET-512BD4.svg?logo=dotnet&logoColor=white">
-<img src="https://img.shields.io/badge/React-61DAFB.svg?logo=react&logoColor=black">
-<img src="https://img.shields.io/badge/Next.js-000000.svg?logo=nextdotjs&logoColor=white">
-<img src="https://img.shields.io/badge/Node.js-339933.svg?logo=nodedotjs&logoColor=white">
-<img src="https://img.shields.io/badge/Express.js-000000.svg?logo=express&logoColor=white">
-<img src="https://img.shields.io/badge/Bootstrap-7952B3.svg?logo=bootstrap&logoColor=white">
-
+<p>
+  <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white">
+  <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white">
+  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white">
+  <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white">
 </p>
 
+### Tools & Platforms
 
-<h4 align="center">⚙️ Tools & Platforms</h4>
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Git-F05032.svg?logo=git&logoColor=white">
-<img src="https://img.shields.io/badge/Linux-FCC624.svg?logo=linux&logoColor=black">
-<img src="https://img.shields.io/badge/Docker-2496ED.svg?logo=docker&logoColor=white">
-<img src="https://img.shields.io/badge/VS%20Code-007ACC.svg?logo=visualstudiocode&logoColor=white">
-<img src="https://img.shields.io/badge/Vercel-000000.svg?logo=vercel&logoColor=white">
-
+<p>
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">
+  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white">
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white">
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## Current Focus
+
+- Strengthening software engineering fundamentals.
+- Building cross-platform applications with Flutter.
+- Learning backend development and database design.
+- Exploring cloud infrastructure and cybersecurity.
+- Studying system architecture and applied AI.
+
+---
+
+## GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=elmanualdealex&show_icons=true&theme=transparent">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=elmanualdealex&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true" alt="GitHub statistics">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elmanualdealex&layout=compact&theme=transparent">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elmanualdealex&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages">
 
 </div>
 
 ---
 
-## 📌 Currently Learning
-
-🌱 Improving my knowledge in:
-
-- Software Engineering principles
-- Artificial Intelligence
-- Cloud Computing
-- Cybersecurity
-- System Design
-
----
-
-## 📫 Connect With Me
+## Connect With Me
 
 <div align="center">
 
-[💼 LinkedIn]()
-
-[🐙 GitHub](https://github.com/elmanualdealex/)
-
-[🌎 Portfolio Website](https://elmanualdealex.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/elmanualdealex)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=googlechrome&logoColor=white)](https://elmanualdealex.com/)
 
 </div>
 
----
-
 <div align="center">
 
-*"Building today what I imagine tomorrow."* 🚀
+*Learn by building. Improve through iteration.*
 
 </div>
