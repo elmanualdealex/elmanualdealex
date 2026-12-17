@@ -88,6 +88,30 @@ Current areas of development:
 
 **Tools:** Git, Docker, Linux, Vercel, VS Code.
 
+## Financial Domain Knowledge
+
+Familiarity with finance, financial markets, and investment concepts, with an interest in the intersection of financial data, software engineering, and technology.
+
+Areas of familiarity and interest:
+
+- Financial markets and investment fundamentals.
+- Personal finance and financial analysis.
+- Investment products and financial instruments.
+- Data-driven financial decision-making.
+- Financial technology (FinTech).
+- Software solutions for investment and wealth management.
+
+## Professional Interests
+
+- Applied Artificial Intelligence & LLM Engineering
+- Backend & Distributed Systems
+- Data Engineering & Analytics
+- Financial Technology (FinTech)
+- Investment & Wealth Management Technology
+- Software Architecture
+- Cloud Infrastructure
+- Cybersecurity
+
 ---
 
 ## Selected Projects
