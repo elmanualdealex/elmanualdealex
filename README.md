@@ -1,136 +1,166 @@
-# Hi, I'm Alex
+# Alejandro Gutiérrez
+### Software Engineering | Backend Development | Applied AI
 
-<div align="center">
+Computer Systems Engineering Student
 
-### Computer Systems Engineering Student
-**Software Engineering · Backend Development · Applied AI**
-
-I'm interested in building reliable software systems and applying artificial intelligence to solve practical problems. I enjoy working across the stack, exploring new technologies, and turning ideas into functional products.
-
-[![GitHub Followers](https://img.shields.io/github/followers/elmanualdealex?style=flat&logo=github&label=Followers)](https://github.com/elmanualdealex)
-[![Profile Views](https://komarev.com/ghpvc/?username=elmanualdealex&color=blue&style=flat&label=Profile%20Views)](https://github.com/elmanualdealex)
-
-</div>
+[GitHub](https://github.com/elmanualdealex) · [Portfolio](https://elmanualdealex.com/)
 
 ---
 
-## About Me
+## Professional Summary
 
-I'm a Computer Systems Engineering student focused on software engineering, backend development, and applied artificial intelligence.
+Computer Systems Engineering student interested in designing, developing, and delivering reliable software systems.
 
-I learn by building: designing applications, working with APIs and databases, experimenting with AI-powered systems, and understanding the engineering decisions behind reliable software.
+Focused on backend engineering, data-driven applications, and applied artificial intelligence. Particularly interested in building AI-powered software using LLM APIs, integrating external tools, designing structured data workflows, and developing practical solutions to real-world problems.
 
-My main interests include:
+I approach software development through continuous learning, engineering fundamentals, experimentation, and hands-on projects.
 
-- **Applied AI:** LLM integrations, AI agents, tool calling, and structured outputs.
-- **Backend Engineering:** APIs, business logic, data processing, and system design.
-- **Data Engineering:** SQL, database design, and data-driven applications.
-- **Software Architecture:** Maintainability, scalability, and reliability.
-- **Cloud & Infrastructure:** Deployment, containerization, and distributed systems.
+## Education
 
-## Featured Projects
+**Computer Systems Engineering**  
+Undergraduate Studies — In Progress
 
-Projects where I apply engineering principles and explore practical software solutions.
-
-| Project | Description | Technologies |
-|:---|:---|:---|
-| [**Library Terminal System**](https://github.com/elmanualdealex/library-terminal-system) | A command-line library management system featuring CRUD operations and object-oriented programming. | Java, OOP |
+Academic interests:
+- Software Engineering
+- Data Structures and Algorithms
+- Database Systems
+- Computer Networks
+- Systems Architecture
+- Artificial Intelligence
 
 ---
 
-## Technical Stack
+## Technical Skills
 
 ### Programming Languages
 
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white">
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white">
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white">
-  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white">
-  <img alt="C" src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white">
-  <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white">
-  <img alt="Bash" src="https://img.shields.io/badge/Bash-121011?style=flat&logo=gnubash&logoColor=white">
-</p>
+| Technology | Focus |
+|:---|:---|
+| Python | Backend development and applied AI |
+| SQL | Relational databases and data querying |
+| Java | Object-oriented programming |
+| C# | Application development |
+| C / C++ | Programming fundamentals |
+| Rust | Systems programming |
+| Go | Backend and systems development |
+| Bash | Shell scripting and automation |
 
-### Backend & Frameworks
+### Backend & Application Development
 
-<p>
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white">
-  <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white">
-  <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white">
-</p>
+- RESTful API design and development
+- Backend application architecture
+- Object-oriented programming
+- CRUD operations and data processing
+- Full-stack application development
 
-### Databases & Infrastructure
+**Technologies:** Python, .NET, Node.js, Express, FastAPI, React, Next.js.
 
-<p>
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white">
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black">
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white">
-  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white">
-</p>
+### Databases & Data
 
-### AI & Developer Tools
+- Relational database concepts
+- SQL queries and data manipulation
+- Database modeling and design
+- Data integration and processing
 
-<p>
-  <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white">
-  <img alt="Claude" src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white">
-  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white">
-</p>
+**Technologies:** SQL, PostgreSQL, Supabase.
+
+### Applied Artificial Intelligence
+
+Current areas of development:
+
+- Large Language Model (LLM) API integration
+- Prompt engineering and context management
+- Function calling and tool integration
+- Structured outputs and data validation
+- AI agents and multi-step workflows
+- Retrieval-Augmented Generation (RAG)
+- AI evaluation, testing, and reliability
+
+**Platforms and tools:** OpenAI API, Anthropic API, Claude Code, Codex.
+
+### Infrastructure & Developer Tools
+
+- Git and GitHub
+- Linux and command-line environments
+- Docker and containerization
+- Application deployment
+- Cloud platforms and infrastructure fundamentals
+
+**Tools:** Git, Docker, Linux, Vercel, VS Code.
 
 ---
 
-## Current Focus
+## Selected Projects
 
-Currently developing my skills in:
+### FleetSync
+**Fleet Management Application**
 
-- Python for backend engineering and application development.
-- SQL and relational database design.
-- LLM APIs, function calling, and structured outputs.
-- AI agents, tool integrations, and retrieval-augmented generation (RAG).
-- Evaluating AI systems for accuracy, reliability, and performance.
-- API development, testing, and production deployment.
-- Software architecture and scalable systems.
+A fleet management software project focused on organizing operational information and building practical business functionality.
+
+**Technologies:** Next.js, Supabase.
+
+[View Repository](https://github.com/elmanualdealex/FleetSync)
+
+### Library Terminal System
+**Command-Line Application**
+
+A library management system developed to practice object-oriented programming, application structure, and CRUD operations.
+
+**Technologies:** Java, Object-Oriented Programming.
+
+[View Repository](https://github.com/elmanualdealex/library-terminal-system)
+
+---
+
+## Current Development
+
+My current learning roadmap is centered on strengthening the foundations required to build production-oriented AI applications.
+
+| Area | Learning Objectives |
+|:---|:---|
+| Python | Advanced language fundamentals, APIs, testing, and backend development |
+| SQL | PostgreSQL, joins, aggregation, indexing, and database design |
+| Backend Engineering | FastAPI, REST APIs, validation, and application architecture |
+| LLM Engineering | OpenAI and Anthropic APIs, function calling, and structured outputs |
+| Agentic Systems | Tool orchestration, multi-step workflows, and agent behavior |
+| AI Evaluation | Testing, accuracy, reliability, latency, and cost optimization |
+| Infrastructure | Docker, AWS fundamentals, deployment, and monitoring |
+
+---
 
 ## Engineering Principles
 
-- Build practical solutions to real-world problems.
-- Prefer simple, maintainable, and well-structured systems.
-- Validate ideas through working prototypes.
-- Test behavior instead of assuming correctness.
-- Learn through experimentation and iteration.
+- **Understand the problem:** Build solutions around actual requirements rather than unnecessary complexity.
+- **Build and iterate:** Validate ideas through working prototypes and continuous improvement.
+- **Design for reliability:** Prioritize correctness, maintainability, and predictable behavior.
+- **Test systematically:** Verify software behavior through automated testing and evaluation.
+- **Keep learning:** Develop strong engineering fundamentals and apply them through practical projects.
 
 ---
 
-## GitHub Statistics
+## Professional Interests
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=elmanualdealex&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true" alt="GitHub statistics">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elmanualdealex&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages">
-
-</div>
+- Applied Artificial Intelligence
+- AI Agents and LLM Engineering
+- Backend and Distributed Systems
+- Data Engineering
+- Software Architecture
+- Cloud Infrastructure
+- Cybersecurity
 
 ---
 
-## Connect With Me
+## Contact
+
+**Alex Gutiérrez**
+
+- GitHub: [@elmanualdealex](https://github.com/elmanualdealex)
+- Portfolio: [elmanualdealex.com](https://elmanualdealex.com/)
+
+---
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/elmanualdealex)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=googlechrome&logoColor=white)](https://elmanualdealex.com/)
-
-</div>
-
-<div align="center">
-
-*Learn by building. Engineer with purpose.*
+*Building software. Solving problems. Engineering better systems.*
 
 </div>
